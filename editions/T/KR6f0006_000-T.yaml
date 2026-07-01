@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6f0006/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說普門品經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T11/T11n0315a.xml
+    old_id: T11n0315a
+hash: sha256:12c7aa5df4030ad773886c5d64bb3dcb8453007e48cdad05ddfc0638bed87fe8
